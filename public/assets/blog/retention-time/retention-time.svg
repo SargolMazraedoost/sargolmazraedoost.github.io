@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 365" role="img" aria-labelledby="title desc">
+  <title id="title">Measuring retention time on a chromatogram</title>
+  <desc id="desc">Two arrows measure from sample injection at zero to the tops of peaks A and B, at two and five minutes respectively.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8Z" fill="context-stroke"/>
+    </marker>
+    <linearGradient id="peak-a" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#138477" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#138477" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="peak-b" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a44b24" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#a44b24" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="365" rx="14" fill="#f9f7f1"/>
+  <g font-family="system-ui, sans-serif" fill="#26382f" font-size="18">
+    <text x="68" y="31" font-size="20" font-weight="650">Detector signal</text>
+    <path d="M68 62H488 M68 105H488 M68 149H488" fill="none" stroke="#e6e4d9"/>
+    <path d="M121 192 C175 192 173 97 208 97 S241 192 300 192Z" fill="url(#peak-a)"/>
+    <path d="M316 192 C377 192 378 65 418 65 S456 192 488 192Z" fill="url(#peak-b)"/>
+    <path d="M68 46V192H488" fill="none" stroke="#68776e" stroke-width="1.5"/>
+    <path d="M68 192V312 M208 97V265 M418 65V312" fill="none" stroke="#979f95" stroke-width="1.25" stroke-dasharray="4 5"/>
+    <path d="M121 192 C175 192 173 97 208 97 S241 192 300 192" fill="none" stroke="#097468" stroke-width="3" stroke-linecap="round"/>
+    <path d="M316 192 C377 192 378 65 418 65 S456 192 488 192" fill="none" stroke="#a44b24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="208" cy="97" r="4" fill="#097468"/>
+    <circle cx="418" cy="65" r="4" fill="#a44b24"/>
+    <g text-anchor="middle" font-weight="650">
+      <text x="208" y="80" fill="#08665a">Peak A</text>
+      <text x="418" y="48" fill="#97411b">Peak B</text>
+    </g>
+    <g fill="none" stroke-width="2" marker-start="url(#tip)" marker-end="url(#tip)">
+      <path d="M69 265H207" stroke="#097468"/>
+      <path d="M69 312H417" stroke="#a44b24"/>
+    </g>
+    <g text-anchor="middle">
+      <circle cx="68" cy="192" r="4" fill="#26382f"/>
+      <text x="68" y="215">0</text>
+      <text x="208" y="215">2</text>
+      <text x="418" y="215">5</text>
+      <text x="68" y="235" font-size="16">Injection</text>
+      <text x="138" y="254" fill="#08665a" font-weight="650">A · 2 min</text>
+      <text x="243" y="301" fill="#97411b" font-weight="650">B · 5 min</text>
+      <text x="278" y="344" font-size="20">Time after injection (min)</text>
+    </g>
+  </g>
+</svg>
