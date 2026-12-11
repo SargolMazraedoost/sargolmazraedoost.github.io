@@ -50,6 +50,24 @@ export const RESEARCH_INTERESTS = [
 
 export const PUBLICATIONS: Publication[] = [
   {
+    id: "mazraedoost2026systematic",
+    title: "Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review",
+    authors: ["Sargol Mazraedoost", "Yeonjoon Kim"],
+    venue: "Bioengineering, 13(12), 1537",
+    year: 2026,
+    doi: "10.3390/bioengineering13121537",
+    bibtex: `@article{mazraedoost2026systematic,
+  title={Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review},
+  author={Mazraedoost, Sargol and Kim, Yeonjoon},
+  journal={Bioengineering},
+  year={2026},
+  volume={13},
+  number={12},
+  pages={1537},
+  doi={10.3390/bioengineering13121537}
+}`,
+  },
+  {
     id: "mazraedoost2025retention",
     title: "Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model",
     authors: ["Sargol Mazraedoost", "Hadi Sedigh Malekroodi", "Petar Žuvela", "Myunggi Yi", "J. Jay Liu"],
